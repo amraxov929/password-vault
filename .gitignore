@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Never commit real passwords
+vault.json
+passwords_vault.json
+*.tmp
